@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Notes</title>
+</head>
+<body>
+
+<h1>My Notes</h1>
+<a href="/create/">Create New Note</a>
+<ul>
+    {% for note in notes %}
+        <li>
+            <strong>{{ note.title }}</strong><br>
+            {{ note.description }}
+
+			<a href="/edit/{{ note.id }}">Edit</a>
+            <a href="/delete/{{ note.id }}">Delete</a>
+
+        </li>
+    {% endfor %}
+</ul>
+
+</body>
+</html>
